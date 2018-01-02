@@ -1,0 +1,1 @@
+An integer linear program in canonical form is expressed as
